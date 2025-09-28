@@ -2,7 +2,7 @@
   "name": "AbobaToken",
   "symbol": "ABOBA",
   "description": "The most valuable token in the world",
-  "image": "https://raw.githubusercontent.com/whiteprincewithobsession/tofeefee/logo.png",
+  "image": "https://raw.githubusercontent.com/whiteprincewithobsession/tofeefee/refs/heads/main/logo.png",
   "attributes": [
     { "trait_type": "Category", "value": "Utility" },
     { "trait_type": "Network", "value": "Solana Devnet" }
